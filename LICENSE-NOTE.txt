@@ -1,1 +1,0 @@
-This project is provided for educational practice. No formal open-source license has been selected. Add a recognized LICENSE file if you want to grant specific reuse permissions.
